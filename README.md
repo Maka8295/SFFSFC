@@ -1,2 +1,2 @@
 # SFFSFC
-Small form factor Super Famicom with HDMI out and digital audio
+Re-engineered Super Famicom revision 2 PCB on 4 layers and HDMI + TOSLINK out.
